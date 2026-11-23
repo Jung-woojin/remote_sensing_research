@@ -13,6 +13,8 @@
 
 2026-11-16 근거 점검: **주제는 유지하되, 안정 구조·변화·보류의 결합 자체를 신규성으로 주장하지 않습니다.** SASGeo 등 선행연구와 구분하려면 실제 다중시기 UAV–지도에서 위치 오류와 지도 변화를 구분하고, 변화 증거에 따른 신뢰도 보정·선택적 위험 개선을 검증해야 합니다. 이 교집합의 신규성은 아직 가설입니다. [주간 근거와 데이터·랩 제한](weekly/2026-11-16.md)을 함께 확인합니다.
 
+2026-11-23 근거 보강: metric pose 자체도 차별화가 아니며, SatFix의 제공 지도 영역·렌더링 데이터 조건과 실제 변화 GT를 구분합니다. Kyoto 공식 분야 안내의 IST-10 그룹 식별 근거 및 이번 주 EAGLE/GAV와의 과제 차이는 [이번 주 검토](weekly/2026-11-23.md)에 정리합니다. 추천 주제와 가설은 유지합니다.
+
 ## Research narrative
 
 ```mermaid
@@ -37,6 +39,8 @@ flowchart LR
 
 - [PhD research-plan assessment](reports/2026-11-11-phd-research-plan.md) — 후보 주제 비교, 최종 주제, 연구 질문, 지원 전략, 근거 출처
 - [Weekly radar — 2026-11-16](weekly/2026-11-16.md) — 주제 유지, SASGeo·PAUL·ReLATE·Slice-Loc 중복 위험과 OrthoLoC·MovingDrone·VistaLoc-Set 데이터 근거 보강.
+
+- [Weekly radar — 2026-11-23](weekly/2026-11-23.md) — EAGLE/GAV 최신 인접 근거, SatFix metric-pose·공개 상태 제한, Kyoto IST-10 공식 그룹 근거 보강.
 
 ## Evidence standard
 
