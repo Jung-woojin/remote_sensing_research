@@ -42,6 +42,8 @@ flowchart LR
 
 - [Weekly radar — 2026-11-23](weekly/2026-11-23.md) — EAGLE/GAV 최신 인접 근거, SatFix metric-pose·공개 상태 제한, Kyoto IST-10 공식 그룹 근거 보강.
 
+- [Weekly radar — 2026-11-30](weekly/2026-11-30.md) — RigidAnchor의 local-block·렌더링 평가와 코드 공개 제한, UAV-OMVCD 변화 데이터 후보의 접근·면허 제한.
+
 ## Evidence standard
 
 사실, 저자 주장, 지원자 맞춤 해석을 구분합니다. 공식 논문·프로젝트·대학 페이지를 우선으로 하며, 확인하지 못한 지도 가능 여부·모집 가능성·성능 수치는 사실처럼 기록하지 않습니다.
