@@ -15,6 +15,8 @@
 
 2026-11-23 근거 보강: metric pose 자체도 차별화가 아니며, SatFix의 제공 지도 영역·렌더링 데이터 조건과 실제 변화 GT를 구분합니다. Kyoto 공식 분야 안내의 IST-10 그룹 식별 근거 및 이번 주 EAGLE/GAV와의 과제 차이는 [이번 주 검토](weekly/2026-11-23.md)에 정리합니다. 추천 주제와 가설은 유지합니다.
 
+2026-12-14 근거 보강: LT-1652/AGKD는 장기 temporal drift를 직접 다루므로 temporal robustness 자체도 신규성으로 주장하지 않습니다. 정사영상 stale-map belief localization과 StructGeo까지 포함한 [이번 주 검토](weekly/2026-12-14.md)를 기준으로, 실제 cross-view 변화 조건별 calibration·선택적 위험 가설을 유지합니다.
+
 ## Research narrative
 
 ```mermaid
@@ -45,6 +47,8 @@ flowchart LR
 - [Weekly radar — 2026-11-30](weekly/2026-11-30.md) — RigidAnchor의 local-block·렌더링 평가와 코드 공개 제한, UAV-OMVCD 변화 데이터 후보의 접근·면허 제한.
 
 - [Weekly radar — 2026-12-07](weekly/2026-12-07.md) — ObliqueLoc 연속 정합·출력 coverage, GeoLIFT score 보정, ProbInfoNCE/CAV-Geo 합성 appearance·승인형 접근 제한.
+
+- [Weekly radar — 2026-12-14](weekly/2026-12-14.md) — LT-1652/AGKD 공개 자료·날짜 제한, stale-map belief navigation의 정사영상 조건, StructGeo 구조 표현 비교 근거.
 
 ## Evidence standard
 
